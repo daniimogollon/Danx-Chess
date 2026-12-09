@@ -1,55 +1,117 @@
 <!doctype html>
 <html lang="es">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a0a0b">
-<title>Descargar DANx CHESS</title>
-<link rel="icon" href="icon-192.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@300;500&display=swap">
-<style>
-:root{color-scheme:dark}
-body{margin:0;background:#0a0a0b;color:#f3f2ef;font:300 16px/1.6 Inter,system-ui,sans-serif;text-align:center}
-main{max-width:420px;margin:0 auto;padding:40px 20px;display:flex;flex-direction:column;gap:18px}
-img{width:180px;height:180px;margin:0 auto;border-radius:36px}
-h1{font:500 40px/1.1 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em;margin:0}
-.lema{font:italic 500 21px/1.35 'Cormorant Garamond',Georgia,serif;color:#d9c3a0;margin:0}
-a.boton{display:block;padding:15px;border:1px solid #f3f2ef;color:#f3f2ef;text-decoration:none;letter-spacing:.06em}
-a.principal{background:#f3f2ef;color:#0a0a0b;font-weight:500}
-a:focus-visible{outline:3px solid #d9c3a0;outline-offset:3px}
-ol,ul{text-align:left;margin:0;padding-left:22px}
-section{border-top:1px solid #27272b;padding-top:18px;text-align:left}
-h2{font:500 24px 'Cormorant Garamond',Georgia,serif;margin:0 0 8px}
-footer{border-top:1px solid #27272b;padding-top:18px;color:#8b8b90;font-size:14px}
-footer a{color:#f3f2ef}
-</style>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="description" content="Descarga DANx CHESS, disfruta del ajedrez y conoce sus funciones y normas de convivencia.">
+  <title>DANx CHESS — Descargar</title>
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@300;400;500;600&display=swap">
+  <style>
+    :root{color-scheme:dark}
+    *{box-sizing:border-box}
+    body{margin:0;background:#0a0a0b;color:#f3f2ef;font:300 16px/1.7 Inter,system-ui,sans-serif}
+    main{max-width:680px;margin:0 auto;padding:40px 22px 56px;display:flex;flex-direction:column;gap:22px}
+    .hero{text-align:center;display:flex;flex-direction:column;gap:20px}
+    .logo{width:180px;height:180px;max-width:60vw;object-fit:cover;margin:0 auto;border-radius:36px}
+    h1{font:500 clamp(34px,8vw,48px)/1.1 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em;margin:0}
+    .lema{font:italic 500 22px/1.4 'Cormorant Garamond',Georgia,serif;color:#d9c3a0;margin:0}
+    .boton{display:block;padding:15px 18px;border:1px solid #f3f2ef;color:#f3f2ef;text-decoration:none;text-align:center;letter-spacing:.06em}
+    .principal{background:#f3f2ef;color:#0a0a0b;font-weight:500}
+    a:focus-visible{outline:3px solid #d9c3a0;outline-offset:3px}
+    section{border-top:1px solid #27272b;padding-top:22px}
+    h2{font:500 27px/1.2 'Cormorant Garamond',Georgia,serif;margin:0 0 12px;color:#f3f2ef}
+    h3{font:500 18px/1.4 Inter,system-ui,sans-serif;margin:20px 0 8px;color:#d9c3a0}
+    p{margin:0 0 12px}
+    ul,ol{text-align:left;margin:8px 0 14px;padding-left:24px}
+    li{padding-left:4px;margin:5px 0}
+    .muted{color:#a5a5aa}
+    footer{border-top:1px solid #27272b;padding-top:22px;color:#a5a5aa;font-size:14px;text-align:center}
+    footer a,.contact a{color:#f3f2ef;text-underline-offset:3px}
+    .contact{display:flex;flex-direction:column;gap:8px}
+    @media(min-width:560px){main{padding-left:30px;padding-right:30px}.hero{padding-bottom:8px}}
+  </style>
+</head>
+<body>
 <main>
-  <img src="icon-512.png" alt="Icono de DANx CHESS: un rey negro y una reina blanca">
-  <h1>DANx CHESS</h1>
-  <p class="lema">«Protege a tu reina, ya que a ella no pudiste protegerla».</p>
-  <a class="boton principal" href="https://github.com/daniimogollon/Danx-Chess/releases/latest/download/DANx-CHESS.apk">Descargar para Android</a>
-  <a class="boton" href="./">Jugar en el navegador</a>
+  <header class="hero">
+    <img class="logo" src="icon-512.png" alt="Icono de DANx CHESS: un rey negro y una reina blanca">
+    <h1>DANx CHESS</h1>
+    <p class="lema">«Protege a tu reina, ya que a ella no pudiste protegerla».</p>
+    <a class="boton principal" href="https://github.com/daniimogollon/Danx-Chess/releases/latest/download/DANx-CHESS.apk">Descargar para Android</a>
+    <a class="boton" href="./">Jugar en el navegador</a>
+  </header>
+
   <section>
     <h2>Cómo instalar</h2>
     <ol>
       <li>Toca <b>Descargar para Android</b>.</li>
       <li>Abre el archivo descargado.</li>
-      <li>Si tu teléfono lo pide, permite instalar apps de esa fuente.</li>
+      <li>Si tu teléfono lo pide, permite instalar aplicaciones desde esa fuente.</li>
       <li>Toca <b>Instalar</b>.</li>
     </ol>
-    <p>¿Tienes iPhone? El APK no funciona ahí, pero puedes jugar en el navegador.</p>
+    <p class="muted">¿Tienes iPhone? El APK no funciona en iOS, pero puedes jugar en el navegador.</p>
   </section>
+
   <section>
-    <h2>Qué trae</h2>
+    <h2>Una nueva forma de disfrutar el ajedrez.</h2>
+    <p>DANx CHESS es una aplicación creada para disfrutar del ajedrez, jugar partidas y conectar con otros usuarios mediante sus funciones online.</p>
+  </section>
+
+  <section>
+    <h2>Características</h2>
     <ul>
-      <li>Partidas contra la máquina y entre dos.</li>
-      <li>Partidas en línea con código de sala.</li>
-      <li>Frases para proyectarse y días de racha.</li>
-      <li>Tu música mientras juegas.</li>
+      <li>Partidas de ajedrez.</li>
+      <li>Modo online para jugar con otros usuarios.</li>
+      <li>Chat integrado para intercambiar mensajes con tu oponente.</li>
+      <li>Reproducción de música durante las partidas.</li>
+      <li>Modo offline.</li>
     </ul>
   </section>
+
+  <section>
+    <h2>Normas de convivencia</h2>
+    <p>DANx CHESS está dirigido a todo público. Por ello, el respeto entre usuarios es fundamental.</p>
+    <h3>No se permite:</h3>
+    <ul>
+      <li>El uso de insultos, groserías o lenguaje ofensivo.</li>
+      <li>El acoso o las amenazas hacia otros usuarios.</li>
+      <li>Los mensajes discriminatorios.</li>
+      <li>El spam o el uso inadecuado del chat.</li>
+      <li>Compartir información personal de terceros sin su consentimiento.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Sistema de reportes</h2>
+    <p>La aplicación cuenta con un sistema de detección y reporte de palabras ofensivas o inapropiadas.</p>
+    <p>Su objetivo es identificar posibles incumplimientos de las normas y contribuir a mantener un entorno respetuoso para todos.</p>
+  </section>
+
+  <section>
+    <h2>Privacidad y responsabilidad</h2>
+    <p>Los usuarios deben evitar compartir información personal, contraseñas o datos privados mediante el chat.</p>
+    <p>El uso de las funciones online implica el compromiso de respetar las normas de convivencia.</p>
+  </section>
+
+  <section>
+    <h2>Sobre el proyecto</h2>
+    <p>DANx CHESS es un proyecto independiente desarrollado por Danny B.</p>
+    <p>Esta es su primera versión pública. La aplicación continuará evolucionando mediante futuras actualizaciones, mejoras y nuevas características.</p>
+    <p>Gracias por descargar y apoyar DANx CHESS.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contacto y sugerencias</h2>
+    <p>Para informar sobre errores, enviar reportes o compartir recomendaciones, puedes comunicarte a través de mis canales personales:</p>
+    <a href="https://www.tiktok.com/@d4nnixm.sand0val" target="_blank" rel="noopener noreferrer">TikTok: @d4nnixm.sand0val</a>
+    <a href="mailto:stardanxny@gmail.com">Correo: stardanxny@gmail.com</a>
+  </section>
+
   <footer>
-    DANx CHESS. By: Danny B<br>
-    <a href="https://www.tiktok.com/@d4nnixm.sand0val" target="_blank" rel="noopener">TikTok: @d4nnixm.sand0val</a>
+    DANx CHESS · Desarrollado por Danny B.
   </footer>
 </main>
+</body>
 </html>
