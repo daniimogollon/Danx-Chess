@@ -4,6 +4,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0a0b">
 <style>body{margin:0}[hidden]{display:none!important}</style>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
 <title>Danx Chess</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
@@ -139,7 +141,7 @@ a.boton{display:block;text-align:center;text-decoration:none;color:var(--fg);bor
 </section>
 
 <section id="v-inicio" hidden>
-  <div><h1>DANX CHESS</h1><p class="mut">Versión 2.1</p></div>
+  <div><h1>DANX CHESS</h1><p class="mut">Versión 2.2</p></div>
   <div id="racha" class="aviso"></div>
   <button id="seguir" class="pri" hidden>Seguir la partida</button>
   <button class="modo" data-nueva="ia"></button>
@@ -957,3 +959,5 @@ $('misPalabras').value=aj.misPalabras;$('misPalabras').oninput=e=>{aj.misPalabra
 aplicarAjustes();verPerfil();
 if(aj.genero&&aj.pais&&aj.edad)ir('inicio');else{document.body.classList.add('entrando');ir('entrada')}
 </script>
+
+<script>if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js')</script>
